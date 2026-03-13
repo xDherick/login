@@ -1,17 +1,8 @@
 # Sistema de Login Simples
 
-## Integrantes do Grupo
+## Descrição
 
-* **Dherick Bruçó Rodrigues** – 2420038
-* **Edinelson Barbosa Filho** – 2420937
-* **Maxwell Anabil M. Da Silva** – 2410101
-* **Marcelo Vinícius Assunção Santos** – 2420150
-
----
-
-# Descrição do Projeto
-
-Este projeto consiste em um **sistema simples de autenticação de login**, composto por **frontend e backend**, onde o usuário informa seu **usuário e senha** e o sistema valida as credenciais no servidor.
+Este projeto implementa um **sistema de autenticação de login simples**, composto por **frontend e backend**, onde o usuário informa seu **usuário e senha** e o sistema valida as credenciais no servidor.
 
 O backend verifica se os dados enviados estão corretos e retorna códigos HTTP apropriados:
 
@@ -19,7 +10,7 @@ O backend verifica se os dados enviados estão corretos e retorna códigos HTTP 
 * **401 (Unauthorized)** → Credenciais inválidas
 * **400 (Bad Request)** → Requisição incorreta
 
-O projeto foi desenvolvido **sem utilização de banco de dados**, utilizando credenciais estáticas.
+O projeto foi desenvolvido **sem utilização de banco de dados**, utilizando credenciais estáticas apenas para demonstração.
 
 ---
 
@@ -62,14 +53,13 @@ ProjetoLogin
 
 ## 1. Executar o Backend
 
-1. Abra o terminal na pasta **Backend**
-2. Instale as dependências:
+Abra o terminal na pasta **Backend** e execute:
 
 ```
 npm install
 ```
 
-3. Execute o servidor:
+Depois inicie o servidor:
 
 ```
 node server.js
@@ -106,9 +96,15 @@ Senha:
 
 ---
 
-# Funcionamento do Sistema
+# Funcionamento
 
-1. O usuário digita o **usuário e senha** na interface.
+1. O usuário insere o **usuário e senha** na interface.
 2. O frontend envia uma requisição **POST /login** para o backend.
 3. O backend valida as credenciais.
 4. O sistema retorna uma mensagem informando se o login foi **aceito ou rejeitado**.
+
+---
+
+# Objetivo
+
+Este projeto tem como objetivo demonstrar a comunicação entre **frontend e backend**, utilizando uma **API REST simples**, além da implementação de autenticação básica sem banco de dados.
