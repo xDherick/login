@@ -1,0 +1,36 @@
+body{
+font-family:Arial;
+background:#b9b9b9;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.login-container{
+background:rgb(255, 255, 255);
+padding:300px;
+border-radius:10px;
+width:300px;
+text-align:center;
+}
+
+input{
+width:91%;
+padding:10px;
+margin:10px 0;
+}
+
+button{
+width:100%;
+padding:10px;
+background:#4769ff;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+#resultado{
+margin-top:15px;
+font-weight:bold;
+}
